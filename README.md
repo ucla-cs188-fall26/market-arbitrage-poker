@@ -4,8 +4,6 @@
 
 **Project website:** https://kavehhm.github.io/market-arbitrage-poker/ · **Live app (no install):** https://kavehhm.github.io/market-arbitrage-poker/app/
 
-> **Final submission (CS 188 Core Assignment 4):** branch `final`. The commit is listed in our submission PDF.
-
 Most solvers give you a grid of colours and a number. Rationale solves a heads-up no-limit
 hold'em **river** spot to near-equilibrium (GTO) and then tells you, in plain language and with
 numbers drawn from the solution, **why** each hand plays the way it does: pot odds versus your
@@ -30,7 +28,7 @@ Requirements: [Node.js](https://nodejs.org) 18 or newer and a modern browser (Ch
 There are no dependencies to install.
 
 ```bash
-git clone -b final https://github.com/kavehhm/market-arbitrage-poker.git
+git clone https://github.com/ucla-cs188-fall26/market-arbitrage-poker.git
 cd market-arbitrage-poker
 npm start            # serves the app at http://localhost:5173
 ```
